@@ -1,0 +1,18 @@
+# Datasets & Trained Models 
+part_b_images/dataset/*
+part_b_images/models/*
+!part_b_images/dataset/.gitkeep
+!part_b_images/models/.gitkeep
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# OS generated files (Mac & Windows)
+.DS_Store
+Thumbs.db
